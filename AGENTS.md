@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI coding agents (Claude Code, Codex, Vibe, …) when working with code in this repository.
 
 ## What this module is
 
@@ -9,7 +9,7 @@ dedicated `Glob` implementation class per `GlobType`, so that a `Glob`'s values 
 (`private String name;`) instead of the `Object[]` of core's `DefaultGlob`. It plugs into core through the
 `GlobFactoryService` SPI — nothing else in the module is meant to be called directly.
 
-It depends on `org.globsframework:globs` 5.11-SNAPSHOT (see the workspace-level `CLAUDE.md` for how modules
+It depends on `org.globsframework:globs` 5.11-SNAPSHOT (see the workspace-level `AGENTS.md` for how modules
 resolve each other) and on `org.ow2.asm:asm` / `asm-util`. Because it tracks a core *snapshot*, a core change
 that touches `Glob`/`MutableGlob`/`Field` lands here first: `mvn install` in `globsframework/`, then rebuild
 this module.

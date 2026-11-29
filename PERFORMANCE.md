@@ -1,6 +1,6 @@
 # Performances : Glob par défaut, Glob généré, code généré
 
-Synthèse des mesures dispersées dans les `CLAUDE.md` du workspace (`globs-generate`,
+Synthèse des mesures dispersées dans les `AGENTS.md` du workspace (`globs-generate`,
 `globs-bin-serialisation`, `globs-grpc`, `globs-fix`). Rien n'est mesuré ici : ce fichier ne fait que
 rassembler et confronter des chiffres déjà relevés, avec la référence du benchmark à relancer pour
 les revérifier.

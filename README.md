@@ -159,7 +159,7 @@ mvn -o test-compile dependency:build-classpath -Dmdep.outputFile=/tmp/cp.txt
 java -cp target/classes:target/test-classes:$(cat /tmp/cp.txt) org.openjdk.jmh.Main FromGlobCallerPerf
 ```
 
-`CLAUDE.md` documents how generation works, the class naming and the invariants the tests pin down;
+`AGENTS.md` documents how generation works, the class naming and the invariants the tests pin down;
 `PERFORMANCE.md` collects the measurements from every module that adopted this.
 
 ## License
